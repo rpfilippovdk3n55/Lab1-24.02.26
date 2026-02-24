@@ -1,0 +1,248 @@
+﻿
+      <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+      <head>
+        <meta charset='utf-8'>
+        <title>Converted from Markdown</title>
+        <!--[if gte mso 9]>
+        <xml>
+          <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotPromptForConvert/>
+            <w:DoNotShowInsertAsIcon/>
+          </w:WordDocument>
+        </xml>
+        <![endif]-->
+        <style>
+          @page {
+            size: A4;
+            margin: 2.54cm;
+          }
+          body { 
+            font-family: 'Times New Roman', serif; 
+            font-size: 12pt;
+            line-height: 1.5; 
+            margin: 0;
+            padding: 0;
+            color: #000;
+          }
+          h1 { font-size: 18pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          h2 { font-size: 16pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          h3 { font-size: 14pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          p { margin: 6pt 0; }
+          code { 
+            font-family: 'Courier New', monospace;
+            background-color: #f5f5f5;
+            padding: 2pt;
+            border: 1pt solid #ddd;
+          }
+          pre { 
+            font-family: 'Courier New', monospace;
+            background-color: #f5f5f5;
+            padding: 6pt;
+            border: 1pt solid #ddd;
+            margin: 6pt 0;
+            white-space: pre-wrap;
+          }
+          blockquote { 
+            border-left: 3pt solid #ccc;
+            margin: 6pt 0;
+            padding-left: 12pt;
+            font-style: italic;
+          }
+          table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 6pt 0;
+          }
+          th, td {
+            border: 1pt solid #000;
+            padding: 3pt 6pt;
+            text-align: left;
+          }
+          th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+          }
+          ul, ol {
+            margin: 6pt 0;
+            padding-left: 24pt;
+          }
+          li {
+            margin: 3pt 0;
+          }
+        </style>
+      </head>
+      <body>
+        <h1>Лабораторная работа №1</h1>
+<h2>Установка Linux Fedora на виртуальную машину и базовая настройка</h2>
+<p>Студент: Филиппов Рудольф Павлович<br>Группа: НБИбд-02-25  </p>
+<hr>
+<h1>Цель работы</h1>
+<p>Получение практических навыков:</p>
+<ul>
+<li>установки операционной системы Linux</li>
+<li>создания виртуальной машины</li>
+<li>настройки базовых сервисов системы</li>
+<li>работы с терминалом Linux</li>
+</ul>
+<hr>
+<h1>Задание</h1>
+<p>Установить операционную систему Fedora на виртуальную машину VirtualBox, выполнить первичную настройку системы, обновить пакеты и установить необходимое программное обеспечение.</p>
+<hr>
+<h1>Используемое программное обеспечение</h1>
+<ul>
+<li>VirtualBox  </li>
+<li>Fedora Sway ISO  </li>
+<li>терминал Linux  </li>
+<li>пакетный менеджер dnf</li>
+</ul>
+<hr>
+<h1>Ход выполнения работы</h1>
+<h2>1. Создание виртуальной машины</h2>
+<p>Создана новая виртуальная машина со следующими параметрами:</p>
+<ul>
+<li>тип системы Linux Fedora  </li>
+<li>оперативная память 2048 МБ  </li>
+<li>виртуальный диск 80 ГБ  </li>
+<li>формат диска динамический</li>
+</ul>
+<hr>
+<h2>2. Подключение ISO</h2>
+<p>К виртуальной машине подключён установочный ISO-образ Fedora.</p>
+<p>После запуска машины выполнена загрузка Live-режима.</p>
+<hr>
+<h2>3. Установка операционной системы</h2>
+<p>В процессе установки:</p>
+<ul>
+<li>выбран язык системы  </li>
+<li>установлен часовой пояс  </li>
+<li>настроена клавиатура  </li>
+<li>создан пользователь  </li>
+<li>задан пароль root  </li>
+<li>задано имя компьютера</li>
+</ul>
+<p>После завершения установки выполнена перезагрузка.</p>
+<hr>
+<h2>4. Первый запуск системы</h2>
+<p>После загрузки выполнен вход под созданным пользователем.</p>
+<p>Запущен терминал.</p>
+<hr>
+<h2>5. Обновление системы</h2>
+<pre><code class="language-bash">sudo dnf -y update
+
+---
+
+## 6. Установка необходимых пакетов 
+
+```bash 
+sudo dnf -y group install development-tools
+sudo dnf -y install tmux mc kitty
+
+---
+
+## 7. Анализ загрузки системы 
+
+```bash
+dmesg | less
+
+Получена информация:
+ • версия ядра Linux
+ • модель процессора
+ • объём оперативной памяти
+ • гипервизор
+ • файловая система
+
+---
+
+# Вывод
+
+В ходе лабораторной работы была успешно установлена операционная система Linux Fedora на виртуальную машину.
+
+Были получены практические навыки:
+ • создания виртуальных машин
+ • установки Linux
+ • обновления системы
+ • установки программ
+ • работы с терминалом
+
+Поставленная цель достигнута.
+
+---
+
+# Ответы на контрольные вопросы
+
+## 1. Что содержит учётная запись пользователя
+
+Имя пользователя, UID, GID, домашний каталог, пароль, оболочку, группы.
+
+⸻
+
+## 2. Основные команды
+
+Получение справ
+
+```bash
+man ls
+
+Перемещение 
+
+```bash 
+cd /home 
+
+Просмотр файлов 
+
+```bash
+ls
+
+Размер каталога 
+
+```bash 
+du -sh folder 
+
+Создание 
+
+```bash 
+mkdir test 
+Touch file.txt
+
+Удаление
+
+```bash 
+rm file.txt
+
+Права 
+
+```bash
+chmod 755 file
+
+История 
+
+```bash
+history
+
+## 3. Что такое файловая система
+
+Файловая система — способ организации хранения данных.
+
+Примеры:
+ • ext4 — Linux
+ • NTFS — Windows
+ • FAT32 — универсальная
+
+---
+
+## 4. Просмотр подмонтированных систем
+
+```bash
+df -h
+
+## 5. Как удалить зависший процесс 
+
+```bash 
+kill PID
+</code></pre>
+
+      </body>
+      </html>
+    
